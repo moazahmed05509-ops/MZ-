@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZ Learning | منصة تعليم البرمجة</title>
+    <meta name="description" content="منصة MZ لتعليم البرمجة الاحترافية. تعلم أقوى لغات البرمجة واصنع مستقبلك.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mz-learning.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="mz-text">MZ</span> Learning
+            </div>
+            <div class="nav-links">
+                <a href="mz-company.html">الرئيسية (MZ Company)</a>
+                <a href="#courses-section">الكورسات</a>
+                <a href="#my-learning-section" id="my-learning-link" style="display:none;">تعليمي</a>
+            </div>
+            <div class="auth-buttons" id="auth-buttons">
+                <button class="btn btn-outline" onclick="openModal('login-modal')">تسجيل الدخول</button>
+                <button class="btn btn-primary" onclick="openModal('register-modal')">حساب جديد</button>
+            </div>
+            <div class="user-profile" id="user-profile" style="display:none;">
+                <span id="username-display" class="username"></span>
+                <button class="btn btn-outline-danger" onclick="logout()">خروج</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">تعلم البرمجة، <span class="gradient-text">واكسر الدنيا</span></h1>
+            <p class="hero-subtitle">انطلق في رحلتك البرمجية مع أفضل الكورسات الاحترافية المصممة خصيصاً لتجعلك مبرمجاً من الطراز الرفيع.</p>
+            <div class="hero-cta">
+                <a href="#courses-section" class="btn btn-primary btn-large">ابدأ التعلم الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Available Courses Section -->
+    <section id="courses-section" class="section">
+        <div class="section-header">
+            <h2 class="section-title">الكورسات المتاحة</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="courses-grid" id="courses-grid">
+            <!-- Courses will be injected here via JS -->
+            <div class="loading-spinner"></div>
+        </div>
+    </section>
+
+    <!-- My Learning Section (Visible only when logged in and has purchased courses) -->
+    <section id="my-learning-section" class="section" style="display: none;">
+        <div class="section-header">
+            <h2 class="section-title">كورساتي <span class="gradient-text">(منطقة المشاهدة)</span></h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="courses-grid" id="my-courses-grid">
+            <!-- Purchased courses and videos will be injected here via JS -->
+        </div>
+    </section>
+
+    <!-- Modals -->
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <span class="close-btn" onclick="closeModal('login-modal')">&times;</span>
+            <h2>تسجيل الدخول</h2>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="login-username">اسم المستخدم</label>
+                    <input type="text" id="login-username" required placeholder="أدخل اسم المستخدم">
+                </div>
+                <div class="input-group">
+                    <label for="login-password">كلمة المرور</label>
+                    <input type="password" id="login-password" required placeholder="أدخل كلمة المرور">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">دخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <span class="close-btn" onclick="closeModal('register-modal')">&times;</span>
+            <h2>إنشاء حساب جديد</h2>
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="reg-username">اسم المستخدم</label>
+                    <input type="text" id="reg-username" required placeholder="اختر اسم مستخدم">
+                </div>
+                <div class="input-group">
+                    <label for="reg-password">كلمة المرور</label>
+                    <input type="password" id="reg-password" required placeholder="اختر كلمة مرور قوية">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">إنشاء الحساب</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content glass-panel checkout-panel">
+            <span class="close-btn" onclick="closeModal('checkout-modal')">&times;</span>
+            <h2>شراء الكورس</h2>
+            <div class="checkout-summary">
+                <h3 id="checkout-course-title"></h3>
+                <div class="price-row">
+                    <span>السعر الأساسي:</span>
+                    <span id="checkout-price" class="price-val"></span>
+                </div>
+                <div class="price-row total-row">
+                    <span>الإجمالي:</span>
+                    <span id="checkout-final-price" class="price-val gradient-text"></span>
+                </div>
+            </div>
+            
+            <form id="checkout-form">
+                <input type="hidden" id="checkout-course-id">
+                
+                <!-- Promo Code -->
+                <div class="input-group promo-group">
+                    <label>كود خصم (اختياري)</label>
+                    <div class="promo-input-row">
+                        <input type="text" id="promo-code" placeholder="أدخل كود الخصم هنا">
+                        <button type="button" class="btn btn-outline" id="apply-promo-btn">تطبيق</button>
+                    </div>
+                    <small id="promo-message"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>وسيلة الدفع</label>
+                    <div class="payment-methods">
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="credit_card" checked>
+                            <span class="method-card">💳 بطاقة ائتمان</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="instapay">
+                            <span class="method-card">⚡ إنستاباي</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="vodafone_cash">
+                            <span class="method-card">📱 فودافون كاش</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="input-group" id="payment-details-group">
+                    <label id="payment-details-label" for="payment_details">رقم البطاقة (16 رقم)</label>
+                    <input type="text" id="payment_details" required placeholder="مثال: 1234567812345678">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-pay">إتمام الشراء الآن 🚀</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content glass-panel video-panel">
+            <span class="close-btn" onclick="closeModal('video-modal')">&times;</span>
+            <h2 id="video-title"></h2>
+            <div class="video-container">
+                <iframe id="course-video-frame" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="mz-learning.js"></script>
+</body>
+</html>

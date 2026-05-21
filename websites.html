@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZ | تصفح المواقع</title>
+    <link rel="stylesheet" href="mz-company.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <span class="m">M</span><span class="z">Z</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="mz-company.html">الرئيسية</a></li>
+                    <li><a href="websites.html" class="active">المواقع</a></li>
+                    <li><a href="profile.html">حسابي</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons" id="auth-section">
+                <button class="btn btn-outline btn-small" id="login-btn">تسجيل الدخول</button>
+            </div>
+            <div class="mobile-menu"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="websites" style="padding-top: 150px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>معرض <span class="gradient-text">المواقع الإلكترونية</span></h2>
+                <p>اختر القالب الأنسب لعملك واشتريه فوراً</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="متجر">
+                        <div class="card-badge">الأكثر مبيعاً</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>متجر إلكتروني متكامل</h3>
+                        <p>لوحة تحكم ونظام سلة مشتريات.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">3000 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="متجر إلكتروني متكامل" data-price="3000">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="شركة">
+                    </div>
+                    <div class="card-content">
+                        <h3>موقع تعريفي للشركات</h3>
+                        <p>تصميم أنيق للخدمات والتواصل.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">2000 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="موقع تعريفي للشركات" data-price="2000">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1507238692062-810ceecf79bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="مدونة">
+                    </div>
+                    <div class="card-content">
+                        <h3>مدونة شخصية / محفظة</h3>
+                        <p>مريحة للعين للمستقلين والكتاب.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">1000 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="مدونة شخصية / محفظة" data-price="1000">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="لوحة تحكم">
+                        <div class="card-badge">جديد</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>لوحة تحكم (Dashboard)</h3>
+                        <p>تطبيق إدارة مع إحصائيات متقدمة ورسوم بيانية.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">4000 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="لوحة تحكم (Dashboard)" data-price="4000">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="عقارات">
+                    </div>
+                    <div class="card-content">
+                        <h3>موقع عقارات احترافي</h3>
+                        <p>نظام بحث متقدم وعرض الشقق والفلل على الخريطة.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">5000 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="موقع عقارات احترافي" data-price="5000">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card glass-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="تعليمي">
+                    </div>
+                    <div class="card-content">
+                        <h3>منصة كورسات تعليمية</h3>
+                        <p>تسجيل الطلاب وعرض الدروس بالفيديو.</p>
+                        <div class="price-container">
+                            <span class="price-label">السعر:</span>
+                            <span class="price-value">3500 <span class="currency">ج.م</span></span>
+                        </div>
+                        <div class="card-actions">
+                            <a href="رابط_المعاينة_هنا" target="_blank" class="btn btn-outline">معاينة الموقع</a>
+                            <button class="btn btn-primary buy-btn" data-website="منصة كورسات تعليمية" data-price="3500">شراء الآن</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals Placeholder (Needs identical modals from index) -->
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal glass-card">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="login">تسجيل الدخول</button>
+                <button class="tab-btn" data-tab="register">حساب جديد</button>
+            </div>
+            
+            <div class="tab-content active" id="login-tab">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>اسم المستخدم</label>
+                        <input type="text" id="login-username" required>
+                    </div>
+                    <div class="form-group">
+                        <label>كلمة المرور</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <p class="error-msg" id="login-error"></p>
+                    <button type="submit" class="btn btn-primary full-width">دخول</button>
+                </form>
+            </div>
+            
+            <div class="tab-content" id="register-tab">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label>اسم المستخدم</label>
+                        <input type="text" id="register-username" required>
+                    </div>
+                    <div class="form-group">
+                        <label>كلمة المرور</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <p class="error-msg" id="register-error"></p>
+                    <button type="submit" class="btn btn-primary full-width">إنشاء حساب</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal glass-card checkout-modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <h3>إتمام الشراء</h3>
+            <div class="checkout-details">
+                <p><strong>الموقع:</strong> <span id="checkout-website-name"></span></p>
+                <p><strong>السعر:</strong> <span id="checkout-price"></span> ج.م</p>
+            </div>
+            
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>طريقة الدفع</label>
+                    <select id="payment-method" required>
+                        <option value="credit_card">💳 بطاقة ائتمان (Visa/Mastercard)</option>
+                        <option value="instapay">📱 إنستاباي (InstaPay)</option>
+                        <option value="vodafone_cash">🔴 فودافون كاش</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="payment-details-group">
+                    <label id="payment-details-label">رقم البطاقة الائتمانية</label>
+                    <input type="text" id="payment-details" placeholder="أدخل 16 رقم" required>
+                </div>
+
+                <div class="form-group promo-group">
+                    <label>كود الخصم (إن وجد)</label>
+                    <div class="promo-input-wrapper">
+                        <input type="text" id="promo-code" placeholder="أدخل كود الخصم">
+                        <button type="button" class="btn btn-outline" id="apply-promo-btn">تطبيق</button>
+                    </div>
+                    <p id="promo-msg" class="promo-msg"></p>
+                </div>
+
+                <div class="checkout-total">
+                    <p>الإجمالي: <span id="checkout-final-price"></span> ج.م</p>
+                </div>
+                
+                <p class="error-msg" id="checkout-error"></p>
+                <button type="submit" class="btn btn-primary full-width glow-effect">تأكيد الدفع وإتمام الشراء</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="msg-modal">
+        <div class="modal glass-card msg-modal-content">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div id="msg-icon" class="msg-icon"><i class="fas fa-check-circle"></i></div>
+            <h3 id="msg-title">نجاح</h3>
+            <p id="msg-text">تمت العملية بنجاح.</p>
+            <button class="btn btn-primary close-msg-btn">حسناً</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="mz-company.js"></script>
+</body>
+</html>
